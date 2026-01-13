@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vibe Central — ETH Boulder 2026</title>
+    <meta name="description" content="Come to Vibe Central to learn, to vibe, to build. An emergent collaborative space at ETH Boulder 2026.">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        midnight: '#0a0a0f',
+                        charcoal: '#12121a',
+                        slate: '#1a1a24',
+                        accent: '#10b981',
+                        accentLight: '#34d399',
+                        purple: '#a855f7',
+                        indigo: '#6366f1',
+                    },
+                    fontFamily: {
+                        mono: ['JetBrains Mono', 'Fira Code', 'monospace'],
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #0a0a0f;
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #10b981 0%, #6366f1 50%, #a855f7 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .gradient-border {
+            background: linear-gradient(135deg, #10b981, #6366f1, #a855f7);
+            padding: 2px;
+            border-radius: 1rem;
+        }
+        .gradient-border-inner {
+            background: #12121a;
+            border-radius: calc(1rem - 2px);
+        }
+        .card {
+            background: linear-gradient(180deg, rgba(26, 26, 36, 0.8) 0%, rgba(18, 18, 26, 0.9) 100%);
+            border: 1px solid rgba(16, 185, 129, 0.15);
+        }
+        .card:hover {
+            border-color: rgba(16, 185, 129, 0.4);
+        }
+        .phase-storm { border-left-color: #f59e0b; }
+        .phase-swarm { border-left-color: #6366f1; }
+        .phase-form { border-left-color: #10b981; }
+    </style>
+</head>
+<body class="font-sans text-gray-300 antialiased">
+
+    <!-- Nav -->
+    <nav class="px-6 py-4 border-b border-slate/50">
+        <div class="max-w-4xl mx-auto flex justify-between items-center">
+            <span class="font-mono text-sm text-accent">vibecentral</span>
+            <a href="https://ethboulder.xyz" target="_blank" class="font-mono text-sm text-gray-500 hover:text-white">ethboulder.xyz ↗</a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="min-h-[85vh] flex flex-col justify-center px-6 py-20">
+        <div class="max-w-4xl mx-auto text-center">
+            <!-- Badge -->
+            <div class="mb-6">
+                <span class="inline-block px-4 py-2 rounded-full bg-accent/10 text-accent text-sm font-mono">
+                    ETH Boulder 2026 · Feb 13-15 · Regen Hub
+                </span>
+            </div>
+
+            <!-- Headline -->
+            <h1 class="text-5xl md:text-7xl font-bold text-white mb-6 leading-tight">
+                Vibe Central
+            </h1>
+
+            <!-- Subhead -->
+            <p class="text-2xl md:text-3xl text-gray-400 mb-4">
+                Come to <span class="gradient-text font-semibold">learn</span>,
+                to <span class="gradient-text font-semibold">vibe</span>,
+                to <span class="gradient-text font-semibold">build</span>.
+            </p>
+
+            <p class="text-lg text-gray-500 mb-10 max-w-2xl mx-auto">
+                An emergent collaborative space where people build together with AI.
+                Not a track you watch. A place you participate in.
+            </p>
+
+            <!-- CTA -->
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="https://lu.ma/o9qpeepn" target="_blank" class="bg-accent hover:bg-accentLight text-white font-semibold px-8 py-4 rounded-lg transition-all duration-200 hover:shadow-lg hover:shadow-accent/25">
+                    Register for ETH Boulder
+                </a>
+                <a href="#weekend" class="text-gray-400 hover:text-white font-medium px-6 py-4 transition-all">
+                    See the weekend ↓
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Three D's -->
+    <section class="px-6 py-20 border-t border-slate">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="font-mono text-accent text-sm mb-4">// what_happens_here</h2>
+            <h3 class="text-3xl md:text-4xl font-bold text-white mb-10">The Three D's</h3>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="card rounded-xl p-6 text-center">
+                    <div class="text-4xl mb-4">💬</div>
+                    <h4 class="text-xl font-semibold text-white mb-2">Dialogues</h4>
+                    <p class="text-gray-400 text-sm">Roundtable conversations and co-design sessions. Collective inquiry, not lectures.</p>
+                </div>
+                <div class="card rounded-xl p-6 text-center">
+                    <div class="text-4xl mb-4">🎤</div>
+                    <h4 class="text-xl font-semibold text-white mb-2">Demos</h4>
+                    <p class="text-gray-400 text-sm">Lightning talks and show-and-tells. Share what you're building, see what others are making.</p>
+                </div>
+                <div class="card rounded-xl p-6 text-center">
+                    <div class="text-4xl mb-4">🛠️</div>
+                    <h4 class="text-xl font-semibold text-white mb-2">Deep Dives</h4>
+                    <p class="text-gray-400 text-sm">Hands-on sessions on tools and techniques. Learn by doing, together.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Weekend -->
+    <section id="weekend" class="px-6 py-20 border-t border-slate">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="font-mono text-accent text-sm mb-4">// the_weekend</h2>
+            <h3 class="text-3xl md:text-4xl font-bold text-white mb-10">Storm → Swarm → Form</h3>
+
+            <div class="space-y-6">
+                <!-- Friday -->
+                <div class="card rounded-xl p-6 md:p-8 border-l-4 phase-storm">
+                    <div class="flex flex-col md:flex-row md:items-center gap-4 mb-4">
+                        <span class="text-amber-500 font-mono text-sm uppercase tracking-wider">Friday</span>
+                        <h4 class="text-2xl font-bold text-white">STORM</h4>
+                    </div>
+                    <p class="text-gray-400 text-lg mb-4">
+                        Brainstorm and ideate with AI tools. Learn vibe coding. Throw ideas at the wall.
+                    </p>
+                    <p class="text-gray-500 text-sm">
+                        Get comfortable with the tools. Surface lots of ideas. Create energy.
+                    </p>
+                </div>
+
+                <!-- Saturday -->
+                <div class="card rounded-xl p-6 md:p-8 border-l-4 phase-swarm">
+                    <div class="flex flex-col md:flex-row md:items-center gap-4 mb-4">
+                        <span class="text-indigo font-mono text-sm uppercase tracking-wider">Saturday</span>
+                        <h4 class="text-2xl font-bold text-white">SWARM</h4>
+                    </div>
+                    <p class="text-gray-400 text-lg mb-4">
+                        Swarm on the best ideas. Collaborate with agents. Build working prototypes.
+                    </p>
+                    <p class="text-gray-500 text-sm">
+                        Match people to projects. Agents flying everywhere. The "hungry hippos" phase.
+                    </p>
+                </div>
+
+                <!-- Sunday -->
+                <div class="card rounded-xl p-6 md:p-8 border-l-4 phase-form">
+                    <div class="flex flex-col md:flex-row md:items-center gap-4 mb-4">
+                        <span class="text-accent font-mono text-sm uppercase tracking-wider">Sunday</span>
+                        <h4 class="text-2xl font-bold text-white">FORM</h4>
+                    </div>
+                    <p class="text-gray-400 text-lg mb-4">
+                        Form coherent projects. Polish and ship. Demo what emerged.
+                    </p>
+                    <p class="text-gray-500 text-sm">
+                        Bring prototypes into final form. Ship it. Celebrate what we built together.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mindful Elements -->
+    <section class="px-6 py-16 border-t border-slate bg-charcoal/30">
+        <div class="max-w-3xl mx-auto text-center">
+            <h2 class="font-mono text-accent text-sm mb-4">// the_vibe</h2>
+
+            <p class="text-xl text-gray-400 mb-8">
+                Spaciousness woven into intensity.
+            </p>
+
+            <div class="flex flex-wrap justify-center gap-4 text-sm">
+                <span class="px-4 py-2 rounded-full bg-slate text-gray-300">🍵 Morning tea ceremonies</span>
+                <span class="px-4 py-2 rounded-full bg-slate text-gray-300">🔔 Hourly gong breaks</span>
+                <span class="px-4 py-2 rounded-full bg-slate text-gray-300">💃 Dance breaks</span>
+                <span class="px-4 py-2 rounded-full bg-slate text-gray-300">🧘 Mindful pauses</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="px-6 py-20 border-t border-slate">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="font-mono text-accent text-sm mb-4">// how_it_works</h2>
+            <h3 class="text-3xl md:text-4xl font-bold text-white mb-10">Emergent by design</h3>
+
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="card rounded-xl p-6">
+                    <h4 class="text-lg font-semibold text-white mb-3">📅 Schedule through Shelling Point</h4>
+                    <p class="text-gray-400 text-sm">
+                        Sessions are proposed and voted on day-of. Submit a talk, vote for what you want to see. The schedule emerges from the community.
+                    </p>
+                </div>
+                <div class="card rounded-xl p-6">
+                    <h4 class="text-lg font-semibold text-white mb-3">🤖 Build with AI agents</h4>
+                    <p class="text-gray-400 text-sm">
+                        Everyone's managing their agent swarms. Share what you need, others send their agents to help. Constant interweaving.
+                    </p>
+                </div>
+                <div class="card rounded-xl p-6">
+                    <h4 class="text-lg font-semibold text-white mb-3">💰 Contributor rewards</h4>
+                    <p class="text-gray-400 text-sm">
+                        Quadratic voting for bounty allocation. Focus on rewarding contributors, not pitch competitions.
+                    </p>
+                </div>
+                <div class="card rounded-xl p-6">
+                    <h4 class="text-lg font-semibold text-white mb-3">🌱 Open source by default</h4>
+                    <p class="text-gray-400 text-sm">
+                        Everything created is forkable, remixable, owned by the commons. Problems not solved here carry forward.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prepare -->
+    <section class="px-6 py-20 border-t border-slate bg-charcoal/30">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="font-mono text-accent text-sm mb-4">// prepare</h2>
+            <h3 class="text-3xl md:text-4xl font-bold text-white mb-6">Want to come ready to build?</h3>
+
+            <div class="gradient-border max-w-2xl">
+                <div class="gradient-border-inner p-6 md:p-8">
+                    <h4 class="text-xl font-semibold text-white mb-3">Learn Vibe Build</h4>
+                    <p class="text-gray-400 mb-4">
+                        A 4-week cohort starting January 20. Learn to build with AI before ETH Boulder.
+                        Arrive at Vibe Central ready to create.
+                    </p>
+                    <a href="https://learnvibe.build" target="_blank" class="inline-flex items-center gap-2 text-accent hover:text-accentLight font-medium">
+                        Learn more at learnvibe.build →
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Get Involved -->
+    <section class="px-6 py-20 border-t border-slate">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="font-mono text-accent text-sm mb-4">// get_involved</h2>
+            <h3 class="text-3xl md:text-4xl font-bold text-white mb-6">Ways to participate</h3>
+
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+                <div class="card rounded-lg p-4 text-center">
+                    <div class="text-2xl mb-2">🛠️</div>
+                    <div class="font-semibold text-white text-sm">Build</div>
+                </div>
+                <div class="card rounded-lg p-4 text-center">
+                    <div class="text-2xl mb-2">🎓</div>
+                    <div class="font-semibold text-white text-sm">Mentor</div>
+                </div>
+                <div class="card rounded-lg p-4 text-center">
+                    <div class="text-2xl mb-2">🎤</div>
+                    <div class="font-semibold text-white text-sm">Speak</div>
+                </div>
+                <div class="card rounded-lg p-4 text-center">
+                    <div class="text-2xl mb-2">📣</div>
+                    <div class="font-semibold text-white text-sm">Spread</div>
+                </div>
+                <div class="card rounded-lg p-4 text-center">
+                    <div class="text-2xl mb-2">💵</div>
+                    <div class="font-semibold text-white text-sm">Fund</div>
+                </div>
+                <div class="card rounded-lg p-4 text-center">
+                    <div class="text-2xl mb-2">✨</div>
+                    <div class="font-semibold text-white text-sm">Vibe</div>
+                </div>
+            </div>
+
+            <p class="text-center text-gray-500 mt-8">
+                All roles are fluid. Move between them as the weekend unfolds.
+            </p>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="px-6 py-20 border-t border-slate">
+        <div class="max-w-2xl mx-auto text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-white mb-6">See you at Vibe Central</h2>
+            <p class="text-gray-400 mb-10">
+                Regen Hub, Boulder, Colorado. February 13-15, 2026.
+            </p>
+
+            <a href="https://lu.ma/o9qpeepn" target="_blank" class="inline-block bg-accent hover:bg-accentLight text-white font-semibold px-10 py-5 rounded-lg text-xl transition-all duration-200 hover:shadow-lg hover:shadow-accent/25">
+                Register for ETH Boulder
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="px-6 py-12 border-t border-slate">
+        <div class="max-w-4xl mx-auto text-center">
+            <p class="text-gray-500 text-sm mb-4">
+                Part of <a href="https://ethboulder.xyz" target="_blank" class="text-gray-400 hover:text-white">ETH Boulder 2026</a>
+            </p>
+            <p class="text-gray-600 text-sm">
+                Powered by <a href="https://regenhub.xyz" target="_blank" class="text-gray-500 hover:text-gray-400">Regen Hub</a> ·
+                Connected to <a href="https://learnvibe.build" target="_blank" class="text-gray-500 hover:text-gray-400">Learn Vibe Build</a>
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>

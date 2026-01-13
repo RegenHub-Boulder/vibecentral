@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coordinate — Vibe Central</title>
+    <meta name="robots" content="noindex, nofollow">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        midnight: '#0a0a0f',
+                        charcoal: '#12121a',
+                        slate: '#1a1a24',
+                        accent: '#10b981',
+                        amber: '#f59e0b',
+                        indigo: '#6366f1',
+                    },
+                    fontFamily: {
+                        mono: ['JetBrains Mono', 'Fira Code', 'monospace'],
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <style>
+        body { background-color: #0a0a0f; }
+        .card {
+            background: linear-gradient(180deg, rgba(26, 26, 36, 0.8) 0%, rgba(18, 18, 26, 0.9) 100%);
+            border: 1px solid rgba(99, 102, 241, 0.15);
+        }
+        .status-open { border-left-color: #f59e0b; }
+        .status-decided { border-left-color: #10b981; }
+        .status-blocked { border-left-color: #ef4444; }
+    </style>
+</head>
+<body class="font-sans text-gray-300 antialiased">
+
+    <!-- Nav -->
+    <nav class="px-6 py-4 border-b border-slate/50">
+        <div class="max-w-5xl mx-auto flex justify-between items-center">
+            <div class="flex items-center gap-4">
+                <a href="index.html" class="font-mono text-sm text-gray-400 hover:text-white">← vibecentral</a>
+                <span class="text-gray-600">|</span>
+                <span class="font-mono text-sm text-amber">coordination hub</span>
+            </div>
+            <div class="flex gap-4 text-sm">
+                <a href="schedule.html" class="text-gray-500 hover:text-white">Schedule</a>
+                <a href="sponsor.html" class="text-gray-500 hover:text-white">Sponsor</a>
+                <a href="speak.html" class="text-gray-500 hover:text-white">Speak</a>
+                <a href="help.html" class="text-gray-500 hover:text-white">Help</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <section class="px-6 py-12 border-b border-slate">
+        <div class="max-w-5xl mx-auto">
+            <h1 class="text-3xl md:text-4xl font-bold text-white mb-4">Coordination Hub</h1>
+            <p class="text-gray-400 text-lg">
+                Internal space for organizing Vibe Central. Not indexed.
+            </p>
+        </div>
+    </section>
+
+    <!-- Quick Links -->
+    <section class="px-6 py-8 border-b border-slate bg-charcoal/30">
+        <div class="max-w-5xl mx-auto">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <a href="schedule.html" class="card rounded-lg p-4 hover:border-accent/40 transition-all text-center">
+                    <div class="text-2xl mb-2">📅</div>
+                    <div class="font-semibold text-white text-sm">Weekend Schedule</div>
+                </a>
+                <a href="sponsor.html" class="card rounded-lg p-4 hover:border-accent/40 transition-all text-center">
+                    <div class="text-2xl mb-2">💰</div>
+                    <div class="font-semibold text-white text-sm">Sponsor Info</div>
+                </a>
+                <a href="speak.html" class="card rounded-lg p-4 hover:border-accent/40 transition-all text-center">
+                    <div class="text-2xl mb-2">🎤</div>
+                    <div class="font-semibold text-white text-sm">Lead a Session</div>
+                </a>
+                <a href="help.html" class="card rounded-lg p-4 hover:border-accent/40 transition-all text-center">
+                    <div class="text-2xl mb-2">🙋</div>
+                    <div class="font-semibold text-white text-sm">Help Out</div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Team -->
+    <section class="px-6 py-12 border-b border-slate">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="font-mono text-accent text-sm mb-4">// core_team</h2>
+
+            <div class="overflow-x-auto">
+                <table class="w-full text-left text-sm">
+                    <thead>
+                        <tr class="border-b border-slate text-gray-500">
+                            <th class="py-3 pr-4">Person</th>
+                            <th class="py-3 pr-4">Role</th>
+                            <th class="py-3 pr-4">Focus</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-b border-slate/50">
+                            <td class="py-3 pr-4 font-medium text-white">Aaron Gabriel</td>
+                            <td class="py-3 pr-4 text-accent">Vibe Central Lead</td>
+                            <td class="py-3 pr-4">Vision, facilitation, programming</td>
+                        </tr>
+                        <tr class="border-b border-slate/50">
+                            <td class="py-3 pr-4 font-medium text-white">Thom</td>
+                            <td class="py-3 pr-4 text-indigo">Activation Design</td>
+                            <td class="py-3 pr-4">Coordination, bounty systems, operations</td>
+                        </tr>
+                        <tr class="border-b border-slate/50">
+                            <td class="py-3 pr-4 font-medium text-white">Kevin Owocki</td>
+                            <td class="py-3 pr-4 text-gray-400">ETH Boulder Organizer</td>
+                            <td class="py-3 pr-4">Sponsor relationships, quadratic funding</td>
+                        </tr>
+                        <tr class="border-b border-slate/50">
+                            <td class="py-3 pr-4 font-medium text-white">Hunt</td>
+                            <td class="py-3 pr-4 text-gray-400">Sponsor Coordination</td>
+                            <td class="py-3 pr-4">Finding and managing sponsors</td>
+                        </tr>
+                        <tr class="border-b border-slate/50">
+                            <td class="py-3 pr-4 font-medium text-white">Benjamin</td>
+                            <td class="py-3 pr-4 text-gray-400">Tech Lead</td>
+                            <td class="py-3 pr-4">Shelling Point development</td>
+                        </tr>
+                        <tr class="border-b border-slate/50">
+                            <td class="py-3 pr-4 font-medium text-white">Ash</td>
+                            <td class="py-3 pr-4 text-gray-400">Marketing</td>
+                            <td class="py-3 pr-4">Marketing team coordination</td>
+                        </tr>
+                        <tr class="border-b border-slate/50">
+                            <td class="py-3 pr-4 font-medium text-white">Jon Bo</td>
+                            <td class="py-3 pr-4 text-gray-400">Support</td>
+                            <td class="py-3 pr-4">Parachute co-founder, teaching</td>
+                        </tr>
+                        <tr>
+                            <td class="py-3 pr-4 font-medium text-white">Lucian Hymer</td>
+                            <td class="py-3 pr-4 text-gray-400">Support</td>
+                            <td class="py-3 pr-4">Claude Code wizard, agentic stuff</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Open Questions -->
+    <section class="px-6 py-12 border-b border-slate">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="font-mono text-amber text-sm mb-4">// open_questions</h2>
+            <h3 class="text-2xl font-bold text-white mb-6">Decisions Needed</h3>
+
+            <div class="space-y-4">
+                <div class="card rounded-lg p-5 border-l-4 status-open">
+                    <h4 class="font-semibold text-white mb-2">Sponsor relationships clarity</h4>
+                    <p class="text-gray-400 text-sm mb-2">Need conversation with Kevin/Hunt on how sponsorship works, who does outreach, what the pitch is.</p>
+                    <span class="text-xs text-amber font-mono">Needs: Clarity call</span>
+                </div>
+
+                <div class="card rounded-lg p-5 border-l-4 status-open">
+                    <h4 class="font-semibold text-white mb-2">Shelling Point adaptation</h4>
+                    <p class="text-gray-400 text-sm mb-2">How does Shelling Point work for our grassroots sponsorship model? Benjamin leading but needs alignment.</p>
+                    <span class="text-xs text-amber font-mono">Needs: Tech decision</span>
+                </div>
+
+                <div class="card rounded-lg p-5 border-l-4 status-open">
+                    <h4 class="font-semibold text-white mb-2">Bonfires AI integration</h4>
+                    <p class="text-gray-400 text-sm mb-2">Live knowledge graph from conversations. What API endpoints? How do hackathon tools access it?</p>
+                    <span class="text-xs text-amber font-mono">Needs: Tech spec</span>
+                </div>
+
+                <div class="card rounded-lg p-5 border-l-4 status-open">
+                    <h4 class="font-semibold text-white mb-2">The third D</h4>
+                    <p class="text-gray-400 text-sm mb-2">Dialogues, Demos, and... what? Deep Dives? Drills? Dojos? Need a D-word for hands-on sessions.</p>
+                    <span class="text-xs text-amber font-mono">Needs: Naming decision</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Decided -->
+    <section class="px-6 py-12 border-b border-slate">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="font-mono text-accent text-sm mb-4">// decided</h2>
+            <h3 class="text-2xl font-bold text-white mb-6">What We've Landed On</h3>
+
+            <div class="space-y-4">
+                <div class="card rounded-lg p-5 border-l-4 status-decided">
+                    <h4 class="font-semibold text-white mb-2">Name: Vibe Central</h4>
+                    <p class="text-gray-400 text-sm">It's a place, not a track. Regen Hub becomes Vibe Central during ETH Boulder.</p>
+                </div>
+
+                <div class="card rounded-lg p-5 border-l-4 status-decided">
+                    <h4 class="font-semibold text-white mb-2">Storm → Swarm → Form</h4>
+                    <p class="text-gray-400 text-sm">Friday: Storm (brainstorm). Saturday: Swarm (build prototypes). Sunday: Form (polish & ship).</p>
+                </div>
+
+                <div class="card rounded-lg p-5 border-l-4 status-decided">
+                    <h4 class="font-semibold text-white mb-2">Emergent scheduling via Shelling Point</h4>
+                    <p class="text-gray-400 text-sm">Sessions proposed and voted on day-of. Some anchor slots, rest emerges.</p>
+                </div>
+
+                <div class="card rounded-lg p-5 border-l-4 status-decided">
+                    <h4 class="font-semibold text-white mb-2">Mindful elements</h4>
+                    <p class="text-gray-400 text-sm">Morning tea ceremonies. Hourly gong/dance breaks. Spaciousness woven in.</p>
+                </div>
+
+                <div class="card rounded-lg p-5 border-l-4 status-decided">
+                    <h4 class="font-semibold text-white mb-2">Contributor-based rewards</h4>
+                    <p class="text-gray-400 text-sm">Quadratic voting for bounty allocation. Focus on rewarding contributors, not pitch competitions.</p>
+                </div>
+
+                <div class="card rounded-lg p-5 border-l-4 status-decided">
+                    <h4 class="font-semibold text-white mb-2">Open source by default</h4>
+                    <p class="text-gray-400 text-sm">Everything created is forkable, remixable, owned by the commons.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Action Items -->
+    <section class="px-6 py-12 border-b border-slate">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="font-mono text-indigo text-sm mb-4">// action_items</h2>
+            <h3 class="text-2xl font-bold text-white mb-6">What Needs to Happen</h3>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-4 flex items-center gap-2">
+                        <span class="text-amber">⚡</span> This Week
+                    </h4>
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex items-start gap-3">
+                            <input type="checkbox" class="mt-1 accent-accent">
+                            <span>Clarity call with Kevin/Hunt on sponsors</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <input type="checkbox" class="mt-1 accent-accent">
+                            <span>Set up vibecentral.ethboulder.xyz hosting</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <input type="checkbox" class="mt-1 accent-accent">
+                            <span>Create helper sign-up form (Tally)</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <input type="checkbox" class="mt-1 accent-accent">
+                            <span>Share vision with broader team</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-4 flex items-center gap-2">
+                        <span class="text-indigo">📅</span> Before Feb 13
+                    </h4>
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex items-start gap-3">
+                            <input type="checkbox" class="mt-1 accent-accent">
+                            <span>Shelling Point setup and testing</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <input type="checkbox" class="mt-1 accent-accent">
+                            <span>Confirm Buddhism & AI dialogue</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <input type="checkbox" class="mt-1 accent-accent">
+                            <span>Recruit 3-5 anchor sessions</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <input type="checkbox" class="mt-1 accent-accent">
+                            <span>Finalize bounty/voting mechanics</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <input type="checkbox" class="mt-1 accent-accent">
+                            <span>Bonfires AI integration ready</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Links -->
+    <section class="px-6 py-12">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="font-mono text-accent text-sm mb-4">// resources</h2>
+
+            <div class="grid md:grid-cols-3 gap-4">
+                <a href="index.html" class="card rounded-lg p-4 hover:border-accent/40 transition-all">
+                    <div class="font-semibold text-white mb-1">Public Landing Page →</div>
+                    <p class="text-gray-500 text-sm">Share with participants</p>
+                </a>
+                <a href="https://ethboulder.xyz" target="_blank" class="card rounded-lg p-4 hover:border-accent/40 transition-all">
+                    <div class="font-semibold text-white mb-1">ETH Boulder →</div>
+                    <p class="text-gray-500 text-sm">Main event site</p>
+                </a>
+                <a href="https://learnvibe.build" target="_blank" class="card rounded-lg p-4 hover:border-accent/40 transition-all">
+                    <div class="font-semibold text-white mb-1">Learn Vibe Build →</div>
+                    <p class="text-gray-500 text-sm">4-week cohort</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="px-6 py-8 border-t border-slate">
+        <div class="max-w-5xl mx-auto text-center">
+            <p class="text-gray-600 text-sm">
+                Internal coordination page · Not indexed · Last updated: January 12, 2026
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>

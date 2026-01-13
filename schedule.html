@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schedule — Vibe Central</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        midnight: '#0a0a0f',
+                        charcoal: '#12121a',
+                        slate: '#1a1a24',
+                        accent: '#10b981',
+                        amber: '#f59e0b',
+                        indigo: '#6366f1',
+                    },
+                    fontFamily: {
+                        mono: ['JetBrains Mono', 'Fira Code', 'monospace'],
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <style>
+        body { background-color: #0a0a0f; }
+        .card {
+            background: linear-gradient(180deg, rgba(26, 26, 36, 0.8) 0%, rgba(18, 18, 26, 0.9) 100%);
+            border: 1px solid rgba(99, 102, 241, 0.15);
+        }
+        .phase-storm { border-left-color: #f59e0b; background: linear-gradient(90deg, rgba(245, 158, 11, 0.05) 0%, transparent 100%); }
+        .phase-swarm { border-left-color: #6366f1; background: linear-gradient(90deg, rgba(99, 102, 241, 0.05) 0%, transparent 100%); }
+        .phase-form { border-left-color: #10b981; background: linear-gradient(90deg, rgba(16, 185, 129, 0.05) 0%, transparent 100%); }
+    </style>
+</head>
+<body class="font-sans text-gray-300 antialiased">
+
+    <!-- Nav -->
+    <nav class="px-6 py-4 border-b border-slate/50">
+        <div class="max-w-4xl mx-auto flex justify-between items-center">
+            <a href="index.html" class="font-mono text-sm text-gray-400 hover:text-white">← vibecentral</a>
+            <a href="coordinate.html" class="font-mono text-sm text-gray-500 hover:text-white">coordination →</a>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <section class="px-6 py-12 border-b border-slate">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-3xl md:text-4xl font-bold text-white mb-4">Weekend Schedule</h1>
+            <p class="text-gray-400 text-lg mb-4">
+                Storm → Swarm → Form
+            </p>
+            <p class="text-gray-500 text-sm">
+                This is a skeleton. Most sessions emerge day-of through Shelling Point.
+            </p>
+        </div>
+    </section>
+
+    <!-- Friday -->
+    <section class="px-6 py-12 border-b border-slate">
+        <div class="max-w-4xl mx-auto">
+            <div class="flex items-center gap-4 mb-6">
+                <span class="px-3 py-1 rounded-full bg-amber/20 text-amber text-sm font-mono">Friday Feb 13</span>
+                <h2 class="text-2xl font-bold text-white">STORM</h2>
+            </div>
+            <p class="text-gray-400 mb-8">Brainstorm and ideate with AI tools. Learn vibe coding. Throw ideas at the wall.</p>
+
+            <div class="space-y-3">
+                <div class="card rounded-lg p-4 border-l-4 phase-storm">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <span class="font-mono text-sm text-amber">10:00</span>
+                            <h3 class="font-semibold text-white">Vibe Central Opens</h3>
+                            <p class="text-gray-500 text-sm">Morning tea ceremony</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card rounded-lg p-4 border-l-4 phase-storm">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <span class="font-mono text-sm text-amber">11:00</span>
+                            <h3 class="font-semibold text-white">Opening Circle</h3>
+                            <p class="text-gray-500 text-sm">What is this place? How does it work? Set the container.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card rounded-lg p-4 border-l-4 phase-storm">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <span class="font-mono text-sm text-amber">12:00</span>
+                            <h3 class="font-semibold text-white">Tool Orientation</h3>
+                            <p class="text-gray-500 text-sm">Intro to Claude Code / vibe coding workflow</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card rounded-lg p-4 border-l-4 phase-storm">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <span class="font-mono text-sm text-amber">14:00</span>
+                            <h3 class="font-semibold text-white">Lightning Brainstorm</h3>
+                            <p class="text-gray-500 text-sm">Everyone shares one idea they're curious about</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card rounded-lg p-4 border-l-4 phase-storm opacity-60">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <span class="font-mono text-sm text-amber">16:30</span>
+                            <h3 class="font-semibold text-white">Session Slot</h3>
+                            <p class="text-gray-500 text-sm">TBD — propose via Shelling Point</p>
+                        </div>
+                        <span class="text-xs px-2 py-1 rounded bg-slate text-gray-400">OPEN</span>
+                    </div>
+                </div>
+
+                <div class="card rounded-lg p-4 border-l-4 phase-storm">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <span class="font-mono text-sm text-amber">17:30</span>
+                            <h3 class="font-semibold text-white">First Demos</h3>
+                            <p class="text-gray-500 text-sm">Show what you've been experimenting with (no polish required)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card rounded-lg p-4 border-l-4 phase-storm opacity-60">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <span class="font-mono text-sm text-amber">19:30</span>
+                            <h3 class="font-semibold text-white">Evening Session</h3>
+                            <p class="text-gray-500 text-sm">TBD — propose via Shelling Point</p>
+                        </div>
+                        <span class="text-xs px-2 py-1 rounded bg-slate text-gray-400">OPEN</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Saturday -->
+    <section class="px-6 py-12 border-b border-slate">
+        <div class="max-w-4xl mx-auto">
+            <div class="flex items-center gap-4 mb-6">
+                <span class="px-3 py-1 rounded-full bg-indigo/20 text-indigo text-sm font-mono">Saturday Feb 14</span>
+                <h2 class="text-2xl font-bold text-white">SWARM</h2>
+            </div>
+            <p class="text-gray-400 mb-8">Swarm on the best ideas. Collaborate with agents. Build working prototypes.</p>
+
+            <div class="space-y-3">
+                <div class="card rounded-lg p-4 border-l-4 phase-swarm">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <span class="font-mono text-sm text-indigo">09:00</span>
+                            <h3 class="font-semibold text-white">Morning Tea Ceremony</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card rounded-lg p-4 border-l-4 phase-swarm">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <span class="font-mono text-sm text-indigo">09:30</span>
+                            <h3 class="font-semibold text-white">Day 2 Kickoff</h3>
+                            <p class="text-gray-500 text-sm">What emerged yesterday? What wants to be built?</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card rounded-lg p-4 border-l-4 phase-swarm">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <span class="font-mono text-sm text-indigo">10:00</span>
+                            <h3 class="font-semibold text-white">SWARM MODE Begins</h3>
+                            <p class="text-gray-500 text-sm">Match people to projects. Agents start flying.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card rounded-lg p-4 border-l-4 phase-swarm">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <span class="font-mono text-sm text-indigo">13:00</span>
+                            <h3 class="font-semibold text-white">Help Requests</h3>
+                            <p class="text-gray-500 text-sm">"I'm stuck on X, anyone have 10 min?"</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card rounded-lg p-4 border-l-4 phase-swarm opacity-60">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <span class="font-mono text-sm text-indigo">15:00</span>
+                            <h3 class="font-semibold text-white">Session Slot</h3>
+                            <p class="text-gray-500 text-sm">TBD — propose via Shelling Point</p>
+                        </div>
+                        <span class="text-xs px-2 py-1 rounded bg-slate text-gray-400">OPEN</span>
+                    </div>
+                </div>
+
+                <div class="card rounded-lg p-4 border-l-4 phase-swarm">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <span class="font-mono text-sm text-indigo">16:00</span>
+                            <h3 class="font-semibold text-white">Dialogue: Buddhism & AI</h3>
+                            <p class="text-gray-500 text-sm">Friends from Vermont Buddhist monastic academy</p>
+                        </div>
+                        <span class="text-xs px-2 py-1 rounded bg-accent/20 text-accent">CONFIRMED</span>
+                    </div>
+                </div>
+
+                <div class="card rounded-lg p-4 border-l-4 phase-swarm">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <span class="font-mono text-sm text-indigo">17:00</span>
+                            <h3 class="font-semibold text-white">Progress Demos</h3>
+                            <p class="text-gray-500 text-sm">Where are projects at? What's working?</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card rounded-lg p-4 border-l-4 phase-swarm opacity-60">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <span class="font-mono text-sm text-indigo">19:30</span>
+                            <h3 class="font-semibold text-white">Evening Session</h3>
+                            <p class="text-gray-500 text-sm">TBD — propose via Shelling Point</p>
+                        </div>
+                        <span class="text-xs px-2 py-1 rounded bg-slate text-gray-400">OPEN</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sunday -->
+    <section class="px-6 py-12 border-b border-slate">
+        <div class="max-w-4xl mx-auto">
+            <div class="flex items-center gap-4 mb-6">
+                <span class="px-3 py-1 rounded-full bg-accent/20 text-accent text-sm font-mono">Sunday Feb 15</span>
+                <h2 class="text-2xl font-bold text-white">FORM</h2>
+            </div>
+            <p class="text-gray-400 mb-8">Form coherent projects. Polish and ship. Demo what emerged.</p>
+
+            <div class="space-y-3">
+                <div class="card rounded-lg p-4 border-l-4 phase-form">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <span class="font-mono text-sm text-accent">09:00</span>
+                            <h3 class="font-semibold text-white">Morning Tea Ceremony</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card rounded-lg p-4 border-l-4 phase-form">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <span class="font-mono text-sm text-accent">09:30</span>
+                            <h3 class="font-semibold text-white">Form Kickoff</h3>
+                            <p class="text-gray-500 text-sm">Final project check-in. What's shipping today?</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card rounded-lg p-4 border-l-4 phase-form">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <span class="font-mono text-sm text-accent">10:00</span>
+                            <h3 class="font-semibold text-white">FORM MODE</h3>
+                            <p class="text-gray-500 text-sm">Focused building, polish, documentation</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card rounded-lg p-4 border-l-4 phase-form">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <span class="font-mono text-sm text-accent">13:00</span>
+                            <h3 class="font-semibold text-white">Last Call for Help</h3>
+                            <p class="text-gray-500 text-sm">Final collaboration window</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card rounded-lg p-4 border-l-4 phase-form">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <span class="font-mono text-sm text-accent">14:00</span>
+                            <h3 class="font-semibold text-white">Polish Hour</h3>
+                            <p class="text-gray-500 text-sm">Focus on getting things demoable</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card rounded-lg p-4 border-l-4 phase-form">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <span class="font-mono text-sm text-accent">16:00</span>
+                            <h3 class="font-semibold text-white">🎉 DEMO TIME</h3>
+                            <p class="text-gray-500 text-sm">Final presentations. Show what we built together.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card rounded-lg p-4 border-l-4 phase-form">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <span class="font-mono text-sm text-accent">17:30</span>
+                            <h3 class="font-semibold text-white">Closing Circle</h3>
+                            <p class="text-gray-500 text-sm">Reflections, gratitude, what's next</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recurring -->
+    <section class="px-6 py-12">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="font-mono text-accent text-sm mb-4">// recurring</h2>
+            <h3 class="text-xl font-bold text-white mb-6">Throughout the weekend</h3>
+
+            <div class="flex flex-wrap gap-3">
+                <span class="px-4 py-2 rounded-full bg-slate text-gray-300 text-sm">🔔 Hourly gong breaks</span>
+                <span class="px-4 py-2 rounded-full bg-slate text-gray-300 text-sm">💃 Dance breaks</span>
+                <span class="px-4 py-2 rounded-full bg-slate text-gray-300 text-sm">🎤 Mini-demos anytime</span>
+                <span class="px-4 py-2 rounded-full bg-slate text-gray-300 text-sm">🙋 Help requests</span>
+                <span class="px-4 py-2 rounded-full bg-slate text-gray-300 text-sm">👥 Pair programming</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="px-6 py-8 border-t border-slate">
+        <div class="max-w-4xl mx-auto text-center">
+            <p class="text-gray-600 text-sm">
+                Schedule emerges through <a href="#" class="text-gray-400 hover:text-white">Shelling Point</a> ·
+                <a href="speak.html" class="text-gray-400 hover:text-white">Lead a session</a>
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>

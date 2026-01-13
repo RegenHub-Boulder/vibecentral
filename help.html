@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help Out — Vibe Central</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        midnight: '#0a0a0f',
+                        charcoal: '#12121a',
+                        slate: '#1a1a24',
+                        accent: '#10b981',
+                        amber: '#f59e0b',
+                        indigo: '#6366f1',
+                        purple: '#a855f7',
+                    },
+                    fontFamily: {
+                        mono: ['JetBrains Mono', 'Fira Code', 'monospace'],
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <style>
+        body { background-color: #0a0a0f; }
+        .card {
+            background: linear-gradient(180deg, rgba(26, 26, 36, 0.8) 0%, rgba(18, 18, 26, 0.9) 100%);
+            border: 1px solid rgba(168, 85, 247, 0.15);
+        }
+        .card:hover { border-color: rgba(168, 85, 247, 0.4); }
+    </style>
+</head>
+<body class="font-sans text-gray-300 antialiased">
+
+    <!-- Nav -->
+    <nav class="px-6 py-4 border-b border-slate/50">
+        <div class="max-w-4xl mx-auto flex justify-between items-center">
+            <a href="index.html" class="font-mono text-sm text-gray-400 hover:text-white">← vibecentral</a>
+            <a href="coordinate.html" class="font-mono text-sm text-gray-500 hover:text-white">coordination →</a>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <section class="px-6 py-16 border-b border-slate">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-4xl md:text-5xl font-bold text-white mb-6">Help Out</h1>
+            <p class="text-xl text-gray-400 max-w-2xl">
+                Casual support frameworks. Contribute without heavy commitment.
+            </p>
+        </div>
+    </section>
+
+    <!-- Roles -->
+    <section class="px-6 py-12 border-b border-slate">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="font-mono text-purple text-sm mb-4">// roles</h2>
+            <h3 class="text-2xl font-bold text-white mb-8">Ways to help</h3>
+
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="card rounded-xl p-6">
+                    <div class="flex items-start gap-4">
+                        <div class="text-2xl">🛠️</div>
+                        <div>
+                            <h4 class="text-lg font-semibold text-white mb-2">Builder</h4>
+                            <p class="text-gray-400 text-sm">
+                                Come to build things during the hackathon. Prototype, code, create. Flow between projects.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card rounded-xl p-6">
+                    <div class="flex items-start gap-4">
+                        <div class="text-2xl">🎓</div>
+                        <div>
+                            <h4 class="text-lg font-semibold text-white mb-2">Mentor</h4>
+                            <p class="text-gray-400 text-sm">
+                                Help others who are learning. Answer questions, pair program, offer guidance.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card rounded-xl p-6">
+                    <div class="flex items-start gap-4">
+                        <div class="text-2xl">🎤</div>
+                        <div>
+                            <h4 class="text-lg font-semibold text-white mb-2">Session Leader</h4>
+                            <p class="text-gray-400 text-sm">
+                                Lead a dialogue, demo, or deep dive. Share what you know.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card rounded-xl p-6">
+                    <div class="flex items-start gap-4">
+                        <div class="text-2xl">📣</div>
+                        <div>
+                            <h4 class="text-lg font-semibold text-white mb-2">Ambassador</h4>
+                            <p class="text-gray-400 text-sm">
+                                Spread the word. Invite people. Help others understand what this is.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card rounded-xl p-6">
+                    <div class="flex items-start gap-4">
+                        <div class="text-2xl">💵</div>
+                        <div>
+                            <h4 class="text-lg font-semibold text-white mb-2">Sponsor Outreach</h4>
+                            <p class="text-gray-400 text-sm">
+                                Know people or orgs who might want to sponsor? Help make connections.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card rounded-xl p-6">
+                    <div class="flex items-start gap-4">
+                        <div class="text-2xl">🎨</div>
+                        <div>
+                            <h4 class="text-lg font-semibold text-white mb-2">Design / Comms</h4>
+                            <p class="text-gray-400 text-sm">
+                                Help with visuals, messaging, materials. Make things look and feel good.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card rounded-xl p-6">
+                    <div class="flex items-start gap-4">
+                        <div class="text-2xl">🙋</div>
+                        <div>
+                            <h4 class="text-lg font-semibold text-white mb-2">Day-of Support</h4>
+                            <p class="text-gray-400 text-sm">
+                                Help with logistics during the event. Greet people, manage space, support facilitation.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card rounded-xl p-6">
+                    <div class="flex items-start gap-4">
+                        <div class="text-2xl">✨</div>
+                        <div>
+                            <h4 class="text-lg font-semibold text-white mb-2">Other</h4>
+                            <p class="text-gray-400 text-sm">
+                                Have a skill we haven't thought of? Tell us what you'd like to contribute.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <p class="text-center text-gray-500 mt-8">
+                All roles are fluid. Move between them as the weekend unfolds.
+            </p>
+        </div>
+    </section>
+
+    <!-- Sign Up Form -->
+    <section class="px-6 py-16">
+        <div class="max-w-2xl mx-auto">
+            <h2 class="font-mono text-purple text-sm mb-4">// sign_up</h2>
+            <h3 class="text-2xl font-bold text-white mb-6">Let us know you want to help</h3>
+
+            <div class="card rounded-xl p-6 md:p-8">
+                <!-- Placeholder for Tally form -->
+                <div class="text-center py-8">
+                    <p class="text-gray-400 mb-4">Sign-up form loading...</p>
+                    <p class="text-sm text-gray-500">
+                        If the form doesn't appear,
+                        <a href="#" class="text-purple hover:underline">click here</a>
+                    </p>
+                </div>
+
+                <!--
+                    TALLY EMBED:
+                    1. Create form at tally.so with questions from helper-form-questions.md
+                    2. Get embed code
+                    3. Replace the div above
+                -->
+            </div>
+
+            <div class="mt-8 text-center">
+                <p class="text-gray-500 text-sm">
+                    Don't want to fill out a form? Just
+                    <a href="https://t.me/aarongabriel" target="_blank" class="text-purple hover:underline">message Aaron on Telegram</a>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="px-6 py-8 border-t border-slate">
+        <div class="max-w-4xl mx-auto text-center">
+            <p class="text-gray-600 text-sm">
+                <a href="index.html" class="text-gray-400 hover:text-white">Vibe Central</a> ·
+                <a href="coordinate.html" class="text-gray-400 hover:text-white">Coordination hub</a>
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
